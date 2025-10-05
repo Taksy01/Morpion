@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="600.0" styleClass="menu-vbox" stylesheets="@style-white.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.morpion.MenuController">
+   <children>
+      <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="600.0" styleClass="titre-hbox">
+         <children>
+            <Label prefHeight="84.0" prefWidth="155.0" styleClass="titre1" text="Jeu du" />
+            <Label styleClass="titre2" text="Morpion">
+               <textFill>
+                  <LinearGradient endX="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.42616960406303406" green="0.8094542026519775" blue="0.8684210777282715" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.4436728358268738" green="0.046296294778585434" blue="1.0" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill></Label>
+         </children>
+      </HBox>
+      <Separator prefWidth="200.0" />
+      <VBox alignment="CENTER_LEFT" prefHeight="389.0" prefWidth="600.0" styleClass="button-vbox">
+         <children>
+            <Button fx:id="buttonPlay" mnemonicParsing="false" onAction="#onButtonPlayClicked" prefHeight="65.0" prefWidth="250.0" styleClass="menu-button" text="Jouer">
+               <textFill>
+                  <LinearGradient endX="1.0" endY="0.05213270142180093" startX="0.966824644549763" startY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.2923976480960846" green="0.30682259798049927" blue="0.31578946113586426" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.27328014373779297" green="0.2506091594696045" blue="0.28947368264198303" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill></Button>
+            <Button mnemonicParsing="false" onAction="#onButtonSettingsClicked" prefHeight="65.0" prefWidth="250.0" styleClass="menu-button" text="Paramètres" />
+            <Button fx:id="buttonLeave" mnemonicParsing="false" onAction="#onButtonLeaveClicked" prefHeight="65.0" prefWidth="250.0" styleClass="menu-button-vide" text="Quitter" />
+            <Label alignment="TOP_RIGHT" prefHeight="3.0" prefWidth="523.0" styleClass="credit" text="Alexandre Tricot © Morpion 2025">
+               <font>
+                  <Font size="13.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+   </children>
+</VBox>

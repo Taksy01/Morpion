@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="600.0" styleClass="menu-vbox" stylesheets="@style-white.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.morpion.ConfigController">
+   <children>
+      <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="600.0" styleClass="titre-hbox">
+         <children>
+            <Label prefHeight="68.0" prefWidth="282.0" styleClass="titre1" text="Configurer la" />
+            <Label styleClass="titre2" text="Partie" textFill="WHITE" />
+         </children>
+      </HBox>
+      <Separator prefHeight="1.0" prefWidth="577.0" />
+      <VBox alignment="CENTER_LEFT" prefHeight="362.0" prefWidth="600.0">
+         <children>
+            <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="581.0" styleClass="config-nb-joueurs-hbox">
+               <children>
+                  <Label prefHeight="28.0" prefWidth="153.0" text="Mode de jeu :" />
+                  <Button fx:id="onePlayerButton" mnemonicParsing="false" onAction="#onOnePlayerButtonClicked" prefHeight="45.0" prefWidth="144.0" styleClass="menu-button" text="1 VS Bot" />
+                  <Button fx:id="twoPlayerButton" mnemonicParsing="false" onAction="#onTwoPlayerButtonClicked" prefHeight="45.0" prefWidth="146.0" styleClass="menu-button" text="1 VS 1" />
+               </children>
+            </HBox>
+            <HBox fx:id="botLevelHBox" alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="581.0" styleClass="config-nb-joueurs-hbox">
+               <children>
+                  <Label prefHeight="28.0" prefWidth="154.0" text="Niveau du bot :" />
+                  <Button fx:id="lvl1BotButton" mnemonicParsing="false" onAction="#onLvl1botButtonClicked" prefHeight="45.0" prefWidth="143.0" styleClass="menu-button" text="Niv. 1 (easy)" />
+                  <Button fx:id="lvl2BotButton" mnemonicParsing="false" onAction="#onLvl2botButtonClicked" prefHeight="45.0" prefWidth="146.0" styleClass="menu-button" text="Niv. 2 (hard)" />
+               </children>
+            </HBox>
+            <HBox fx:id="namePane" alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="581.0" styleClass="config-nom-joueurs-hbox">
+               <children>
+                  <Label prefHeight="28.0" prefWidth="113.0" text="Nom du J1 :" />
+                  <TextField fx:id="player1TextField" prefHeight="24.0" prefWidth="120.0" promptText="Nom..." />
+                  <Label fx:id="player2Label" prefHeight="28.0" prefWidth="120.0" text="Nom du J2 :" />
+                  <TextField fx:id="player2TextField" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="25.0" prefWidth="120.0" promptText="Nom..." />
+               </children>
+            </HBox>
+            <HBox fx:id="firstPlayerPane" alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="581.0" styleClass="config-premier-hbox">
+               <children>
+                  <Label prefHeight="28.0" prefWidth="200.0" text="Joueur en premier :" />
+                  <Button fx:id="J1Button" mnemonicParsing="false" onAction="#onJ1ButtonClicked" prefHeight="45.0" prefWidth="50.0" styleClass="menu-button" text="J1" />
+                  <Button fx:id="J2Button" mnemonicParsing="false" onAction="#onJ2ButtonClicked" prefHeight="45.0" prefWidth="50.0" styleClass="menu-button" text="J2" />
+                  <Button fx:id="AleatoireButton" mnemonicParsing="false" onAction="#onAleatoireButtonClicked" prefHeight="45.0" prefWidth="141.0" styleClass="menu-button" text="Aléatoire" />
+               </children>
+            </HBox>
+            <Label fx:id="configWarning" alignment="CENTER" contentDisplay="CENTER" prefHeight="17.0" prefWidth="675.0" styleClass="config-warning" text="Veuillez remplir tous les champs" />
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="581.0" styleClass="config-start-or-back-hbox">
+               <children>
+                  <Button fx:id="buttonCancel" mnemonicParsing="false" onAction="#onButtonCancelClicked" prefHeight="45.0" prefWidth="150.0" styleClass="button-vide" text="Annuler" />
+                  <Button fx:id="buttonStart" mnemonicParsing="false" onAction="#onbuttonStartClicked" prefHeight="45.0" prefWidth="150.0" styleClass="menu-button" text="Commencer" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</VBox>

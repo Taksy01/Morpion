@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="282.0" prefWidth="450.0" styleClass="menu-vbox" stylesheets="@style-white.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.morpion.ResultController">
+   <children>
+      <HBox alignment="CENTER" prefHeight="100.0" prefWidth="600.0" styleClass="titre-hbox">
+         <children>
+            <Label contentDisplay="CENTER" styleClass="titre2" text="Resultats" textFill="WHITE" />
+         </children>
+      </HBox>
+      <Separator prefHeight="1.0" prefWidth="577.0" />
+      <VBox alignment="CENTER_LEFT" prefHeight="412.0" prefWidth="600.0">
+         <children>
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="581.0" styleClass="config-nom-joueurs-hbox">
+               <children>
+                  <Label fx:id="XLabel" alignment="CENTER" prefHeight="56.0" prefWidth="40.0" styleClass="result-x-label" text="X" />
+                  <Label fx:id="player1Label" prefHeight="28.0" prefWidth="155.0" styleClass="result-x-score-label" text="J2" />
+                  <Label fx:id="OLabel" alignment="CENTER" prefHeight="56.0" prefWidth="40.0" styleClass="result-o-label" text="O" />
+                  <Label fx:id="player2Label" prefHeight="28.0" prefWidth="154.0" styleClass="result-o-score-label" text="J1" />
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="581.0" styleClass="config-start-or-back-hbox">
+               <children>
+                  <Button fx:id="confirmButton" mnemonicParsing="false" onAction="#onContinueButtonClicked" prefHeight="45.0" prefWidth="150.0" styleClass="menu-button" text="Continuer" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</VBox>

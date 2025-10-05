@@ -1,0 +1,330 @@
+/* ========================= */
+/*           FONTS           */
+/* ========================= */
+@font-face {
+    font-family: 'Poppins';
+    src: url('Fonts/Poppins-Thin.ttf');
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Fonts/Poppins-Light.ttf');
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Fonts/Poppins-Regular.ttf');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Fonts/Poppins-Medium.ttf');
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Fonts/Poppins-Bold.ttf');
+    font-weight: 800;
+}
+
+/* ========================= */
+/*     ÉLÉMENTS GÉNÉRAUX     */
+/* ========================= */
+Separator {
+    -fx-padding: 0 50 0 50;
+}
+
+TextField {
+    -fx-border-color: linear-gradient(from 0.0% 0.0% to 100.0% 100.0%, #609cf7 0.0%, #5cd1ff 100.0%);
+    -fx-border-radius: 5;
+}
+
+/* ========================= */
+/*     BOUTONS GÉNÉRIQUES    */
+/* ========================= */
+.delete-button {
+    -fx-background-color: linear-gradient(from 0.0% 0.0% to 100.0% 25.1185%, #ff4e4e 0.0%, #da0000 100.0%);
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-font-family: "Poppins";
+    -fx-padding: 0;
+}
+
+.button-vide {
+    -fx-border-color: linear-gradient(from 0.0% 0.0% to 100.0% 100.0%, #609cf7 0.0%, #5cd1ff 100.0%);
+    -fx-background-color: 0;
+    -fx-text-fill: linear-gradient(from 0.0% 0.0% to 100.0% 100.0%, #609cf7 0.0%, #5cd1ff 100.0%);
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-font-family: "Poppins";
+    -fx-font-size: 20;
+    -fx-padding: 0;
+}
+
+.button-vide:hover {
+    -fx-background-color: white;
+}
+
+/* ========================= */
+/*          MENU             */
+/* ========================= */
+.menu-vbox {
+    -fx-background-color: linear-gradient(from 75.545% 38.8626% to 100.0% 100.0%, #ffffff 0.0%, #8fd2ff7a 75.3053%, #7aa7ffc5 100.0%);
+}
+
+.titre-hbox {
+    -fx-padding: 20;
+    -fx-spacing: 15;
+}
+
+.titre1 {
+    -fx-padding: 12 0 0 20;
+    -fx-font-size: 40;
+    -fx-font-family: "Poppins";
+    -fx-font-weight: 500;
+    -fx-text-fill: #3d3d3d;
+
+}
+
+.titre2 {
+    -fx-font-size: 60;
+    -fx-font-family: "Poppins";
+    -fx-text-fill: linear-gradient(from 0.0% 0.0% to 100.0% 100.0%, #70edff 0.0%, #b8a6ff 100.0%);
+    -fx-font-weight: 800;
+}
+
+.button-vbox {
+    -fx-font-family: "Poppins";
+    -fx-padding: 30 0 0 50;
+    -fx-spacing: 30;
+    -fx-font-size: 25;
+}
+
+.menu-button {
+    -fx-background-color: linear-gradient(from 0.0% 0.0% to 100.0% 100.0%, #609cf7 0.0%, #5cd1ff 100.0%);
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-font-family: "Poppins";
+}
+
+.menu-button:hover {
+    -fx-background-color: linear-gradient(from 0.0% 0.0% to 100.0% 100.0%, #3e7cbb 0.0%, #3a9fd6 100.0%);
+}
+
+.menu-button-vide {
+    -fx-border-color: linear-gradient(from 0.0% 0.0% to 100.0% 100.0%, #609cf7 0.0%, #5cd1ff 100.0%);
+    -fx-background-color: 0;
+    -fx-text-fill: linear-gradient(from 0.0% 0.0% to 100.0% 100.0%, #609cf7 0.0%, #5cd1ff 100.0%);
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-font-family: "Poppins";
+}
+
+.menu-button-vide:hover {
+    -fx-background-color: white;
+}
+.credit{
+    -fx-font-size: 13;
+    -fx-text-fill: #609cf7;
+    -fx-font-family: "Poppins";
+}
+/* ========================= */
+/*     PAGE CONFIGURATION    */
+/* ========================= */
+
+.config-titre,
+.config-nb-joueurs-hbox,
+.config-nom-joueurs-hbox,
+.config-premier-hbox {
+    -fx-font-family: "Poppins";
+    -fx-font-size: 20;
+    -fx-padding: 0 0 0 45;
+}
+
+.config-nb-joueurs-hbox {
+    -fx-spacing: 30;
+}
+
+.config-nom-joueurs-hbox {
+    -fx-spacing: 10;
+}
+
+.config-premier-hbox {
+    -fx-spacing: 20;
+}
+
+.config-start-or-back-hbox {
+    -fx-font-family: "Poppins";
+    -fx-spacing: 20;
+    -fx-font-size: 20;
+}
+
+.config-warning {
+    -fx-font-family: "Poppins";
+    -fx-text-fill: red;
+    -fx-font-size: 15;
+}
+
+/* ========================= */
+/*         PAGE JEU          */
+/* ========================= */
+.game-border-pane {
+    -fx-background-color: linear-gradient(from 75.545% 38.8626% to 100.0% 100.0%, #ffffff 0.0%, #8fd2ff7a 75.3053%, #7aa7ffc5 100.0%);
+}
+
+.game-up-hbox {
+    -fx-font-family: "Poppins";
+    -fx-font-size: 20;
+    -fx-spacing: 20;
+    -fx-padding: 20 0 0 20;
+}
+
+.game-button {
+    -fx-background-color: linear-gradient(from 0.0% 0.0% to 100.0% 100.0%, #609cf7 0.0%, #5cd1ff 100.0%);
+    -fx-text-fill: white;
+    -fx-background-radius: 5;
+    -fx-font-family: "Poppins";
+    -fx-font-size: 20;
+}
+
+.game-button:hover {
+    -fx-background-color: linear-gradient(from 0.0% 0.0% to 100.0% 100.0%, #3e7cbb 0.0%, #3a9fd6 100.0%);
+}
+
+.plat-button {
+    -fx-background-color: white;
+    -fx-border-color: #ebebeb;
+    -fx-border-width: 3;
+    -fx-font-family: "Poppins";
+    -fx-font-size: 40;
+    -fx-font-weight: 800;
+}
+
+
+.plat-grid {
+    -fx-border-color: linear-gradient(from 35.545% 38.8626% to 100.0% 100.0%, #8ce6ff 0.0%, #9989ff 100.0%);
+    -fx-border-width: 5;
+    -fx-border-radius: 5;
+    -fx-padding: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.07), 50, 0.5, 0, 0, 50);
+}
+
+.game-player1-label,
+.game-player2-label,
+.game-player1-pts-label,
+.game-player2-pts-label {
+    -fx-font-family: "Poppins";
+    -fx-font-size: 20;
+    -fx-font-weight: 800;
+}
+
+.game-x-label,
+.game-o-label {
+    -fx-font-size: 40;
+    -fx-font-weight: 800;
+}
+
+.game-tour-label {
+    -fx-font-family: "Poppins";
+    -fx-font-size: 20;
+    -fx-text-fill: #3d3d3d;
+}
+
+.game-tour-label2 {
+    -fx-font-family: "Poppins";
+    -fx-font-size: 40;
+    -fx-font-weight: 800;
+}
+.WinnerHBox {
+    -fx-font-family: "Poppins";
+    -fx-font-size: 20;
+    -fx-spacing: 5;
+}
+
+/* ========================= */
+/*         RÉSULTATS         */
+/* ========================= */
+.result-x-label,
+.result-o-label {
+    -fx-font-size: 35;
+    -fx-font-weight: 800;
+}
+
+.result-x-score-label,
+.result-o-score-label {
+    -fx-font-family: "Poppins";
+    -fx-font-size: 20;
+    -fx-font-weight: 800;
+}
+
+/* ========================= */
+/*         ALERTS            */
+/* ========================= */
+.alert {
+    -fx-font-family: "Poppins";
+    -fx-font-size: 12px;
+}
+
+.alert .button {
+    -fx-font-family: "Poppins";
+    -fx-font-size: 12px;
+    -fx-background-color: linear-gradient(from 0.0% 0.0% to 100.0% 100.0%, #609cf7 0.0%, #5cd1ff 100.0%);
+    -fx-text-fill: white;
+    -fx-background-radius: 5;
+}
+
+/* ========================= */
+/*          RÈGLES           */
+/* ========================= */
+.regle-text {
+    -fx-font-family: "Poppins";
+    -fx-font-size: 13;
+    -fx-padding: 0 0 0 15;
+}
+
+/* ========================= */
+/*        PARAMÈTRES         */
+/* ========================= */
+.settings-import-hbox,
+.settings-font-hbox {
+    -fx-font-family: "Poppins";
+    -fx-font-size: 20;
+    -fx-padding: 0 45 0 45;
+}
+
+.color-picker,
+.combo-box {
+    -fx-font-family: "Poppins";
+    -fx-font-size: 17;
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #609cf7, #5cd1ff);
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-min-height: 36px;
+    -fx-max-height: 36px;
+}
+
+.color-picker .label,
+.combo-box .label {
+    -fx-text-fill: white;
+}
+
+.color-picker .arrow,
+.combo-box .arrow {
+    -fx-background-color: white;
+}
+
+.combo-box .button-cell {
+    -fx-text-fill: white;
+}
+
+.combo-box-popup .list-view .list-cell {
+    -fx-text-fill: black;
+}
+
+.settings-textfield {
+    -fx-font-size: 17;
+}

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="412.0" prefWidth="476.0" styleClass="menu-vbox" stylesheets="@style-white.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.morpion.ReglesController">
+   <children>
+      <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="600.0" styleClass="titre-hbox">
+         <children>
+            <Label alignment="CENTER_RIGHT" prefHeight="84.0" prefWidth="228.0" styleClass="titre2" text="Règles" textFill="WHITE" />
+            <Label prefHeight="68.0" prefWidth="151.0" styleClass="titre1" text="du jeu" />
+         </children>
+      </HBox>
+      <Separator prefHeight="1.0" prefWidth="577.0" />
+      <VBox alignment="BOTTOM_CENTER" prefHeight="364.0" prefWidth="476.0">
+         <children>
+            <HBox alignment="CENTER" prefHeight="207.0" prefWidth="476.0">
+               <children>
+                  <ImageView fitHeight="114.0" fitWidth="117.0">
+                     <image>
+                        <Image url="@Images/imageJeu.jpg" />
+                     </image>
+                  </ImageView>
+                  <VBox alignment="CENTER" prefHeight="206.0" prefWidth="293.0">
+                     <children>
+                        <Label prefHeight="70.0" prefWidth="329.0" styleClass="regle-text" text="Deux joueurs s'affrontent sur une grille de 3x3. Chaque joueur joue son symbole à tour de rôle (X ou O)." wrapText="true" />
+                        <Label layoutX="10.0" layoutY="10.0" prefHeight="103.0" prefWidth="367.0" styleClass="regle-text" text="Le but est d'aligner trois symboles identiques horizontalement, verticalement ou en diagonale. Le premier à le faire gagne, sinon c’est une partie nulle." wrapText="true" />
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="79.0" prefWidth="476.0" styleClass="config-start-or-back-hbox">
+               <children>
+                  <Button fx:id="FermerButton" mnemonicParsing="false" onAction="#onFermerButtonClicked" prefHeight="45.0" prefWidth="150.0" styleClass="menu-button" text="Fermer" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</VBox>
